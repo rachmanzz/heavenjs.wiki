@@ -17,7 +17,6 @@
     var hv = new heavenJS({
         control : "webApp",
         data:{
-          cars:["inova","Jazz"],
           book:{name:"management Book"}
         }
     });
