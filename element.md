@@ -1,5 +1,3 @@
-# heavenJS Beta
-
 ### heavenJS innerHTML
     <div control="webApp">
         <div>
