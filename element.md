@@ -6,7 +6,7 @@
             <div stage="book">
                 <!--:
                     return :: element.
-                        <p>hallo,.. I am heavenJS,.. now I am read a ::book.name
+                        <p>hallo,.. I am heavenJS,.. now I am read a ::book.name</p>
                     ::end.
                  :-->
             </div>
