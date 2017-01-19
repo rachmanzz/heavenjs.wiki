@@ -2,15 +2,15 @@
 Looping content to list OL UL, select element, or in table..
 
 
-   <div control="app">
-    <ul>
-      <!--:
-        ~forEach :: cars as list.
-            <li>::list</li>
-         ::end.
-      :-->
-    </ul>
-   </div>
+       <div control="app">
+        <ul>
+          <!--:
+            ~forEach :: cars as list.
+               <li>::list</li>
+            ::end.
+          :-->
+        </ul>
+       </div>
 
 
 ## javascript Instance
