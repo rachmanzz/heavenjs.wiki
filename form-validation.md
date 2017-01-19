@@ -21,4 +21,12 @@
      }
     }
     );
+
+### validation rules
+
+      min : minimum length of field data,
+      max : maximum length of dield data,
+      required : data is required
+      eq : equal or same 
+      [a-z] : validation support simple regex
     
