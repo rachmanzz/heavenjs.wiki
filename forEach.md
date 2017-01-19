@@ -19,3 +19,9 @@ Looping content to list ol ul, select element, or in table..
           control :"app",
           data :{cars:['avanza','inova']}
         });
+
+## looping number ::loop{number}
+
+            ~forEach :: cars as list.
+               <li>::loop{1} ::list</li>
+            ::end.
