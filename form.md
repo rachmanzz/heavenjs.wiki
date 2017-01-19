@@ -16,7 +16,7 @@ form submit not working in get method.
     });
     
     hv.form("login",{
-      onReceive=function(data,status){
+      onReceive:function(data,status){
          // 
       }
     });
