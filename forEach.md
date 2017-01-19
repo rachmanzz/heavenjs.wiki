@@ -1,5 +1,5 @@
 #Looping
-Looping content to list <OL> <UL>, <select> element, or in table..
+Looping content to list OL UL, select element, or in table..
 
 
    <div control="app">
