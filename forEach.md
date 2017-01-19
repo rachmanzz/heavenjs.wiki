@@ -1,5 +1,5 @@
 #Looping
-Looping content to list OL UL, select element, or in table..
+Looping content to list ol ul, select element, or in table..
 
 
        <div control="app">
@@ -15,7 +15,7 @@ Looping content to list OL UL, select element, or in table..
 
 ## javascript Instance
  
-   var app = new heavenJS({
+       var app = new heavenJS({
           control :"app",
           data :{cars:['avanza','inova']}
-    });
+        });
