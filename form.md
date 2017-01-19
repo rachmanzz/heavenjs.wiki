@@ -15,7 +15,7 @@ form submit not working in get method.
         control : "webApp"
     });
     
-    hv.form("login",{
+    app.form("login",{
       onReceive:function(data,status){
          console.log(data);
       }
