@@ -1,5 +1,6 @@
 ### heavenJS innerHTML
 write heavenJS inner html like this..
+
     <div control="webApp">
         <div>
             <div>
