@@ -1,7 +1,5 @@
-# heavenJS Beta
-heavenJS in this version is different, with new code style, heavenJS not leaving a pattern again, because heavenJS stand on html comment,.
- 
 ### heavenJS innerHTML
+write heavenJS inner html like this..
     <div control="webApp">
         <div>
             <div>
@@ -31,7 +29,7 @@ looping number on forEach
                     ::loop{1} ::list
                     ::end.
                     
-### heavenJS call in JavaScript
+### call heavenJS Instance
 
     var hv = new heavenJS({
         control : "webApp",
