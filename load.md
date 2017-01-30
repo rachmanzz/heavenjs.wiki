@@ -22,4 +22,17 @@ usage :
       
 base html
      
-     <div control="app"></div>
+     <div control="app">static template will be injected here</div>
+
+#multiple control
+
+      heavenJS.load({template : [{control : "app", 
+                      load : `<div id="app">
+                      this is a static template
+                      <!--:
+                         ~forEach :: cars as list.
+                               here return of ::list
+                         ::end.
+                      :-->
+                      </div>`
+                      },{control:'webapp',load:'other template'}] })
